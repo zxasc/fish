@@ -1,0 +1,45 @@
+# name: 'Sakura'
+# Ported from sakura.nvim (https://github.com/anAcc22/sakura.nvim)
+# A low-contrast pink colorscheme
+
+# syntax highlighting variables
+fish_color_normal d6c1c5
+fish_color_command c58ea7
+fish_color_keyword a289a1
+fish_color_quote 878fb9 --italics
+fish_color_redirection 8e5c73
+fish_color_end b1989c
+fish_color_error c5505e
+fish_color_param c5a3a9
+fish_color_option 9e97d0
+fish_color_comment 5a525b --italics
+fish_color_selection --background=362e35
+fish_color_operator 8e5c73
+fish_color_escape 847db5
+fish_color_autosuggestion 5a525b
+fish_color_valid_path --underline
+fish_color_history_current --bold
+fish_color_cwd c58ea7
+fish_color_cwd_root c5505e
+fish_color_user 759886
+fish_color_host 878fb9
+fish_color_host_remote b0886f
+fish_color_status c5505e
+fish_color_cancel --reverse
+fish_color_search_match --background=362e35
+fish_color_match --background=362e35
+
+# pager color variables
+fish_pager_color_progress c58ea7
+fish_pager_color_background
+fish_pager_color_prefix c58ea7 --bold
+fish_pager_color_completion d6c1c5
+fish_pager_color_description b1989c
+fish_pager_color_secondary_background
+fish_pager_color_secondary_prefix
+fish_pager_color_secondary_completion
+fish_pager_color_secondary_description
+fish_pager_color_selected_background --background=362e35
+fish_pager_color_selected_prefix c58ea7 --bold
+fish_pager_color_selected_completion d6c1c5
+fish_pager_color_selected_description d6c1c5
